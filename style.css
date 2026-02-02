@@ -1,0 +1,27 @@
+*{
+    margin:0 ;
+    padding: 0;
+    box-sizing: border-box;
+}
+.card1 img{
+    height: 80vh;
+    border-radius: 20px;
+    width: 112%;
+}
+.Cards{
+   background-color: blueviolet;
+   justify-content: center;
+   display: flex;
+   text-align: center;
+   justify-content: space-between;
+}
+.experiences{
+    position: absolute;
+    background-color: cadetblue;
+    height: 220px;
+    width: 220px;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center0;
+    margin-left: 40px;
+}
