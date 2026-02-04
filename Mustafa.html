@@ -7,7 +7,7 @@
 <style>
   body {
     margin: 0;
-    padding: 40px;
+    /* padding: 40px; */
     background: #f4f4f4;
     font-family: Arial, sans-serif;
   }
@@ -152,6 +152,56 @@
       height: 420px;
     }
   }
+
+    .banner {
+      position: relative;
+      width: 350px;
+      font-family: Arial, sans-serif;
+    }
+
+    .banner img {
+      width: 400px;
+      display: block;
+      height: 500px;
+    }
+
+    .content {
+      position: absolute;
+      bottom: 30px;
+      left: 20px;
+      color: white;
+    }
+
+    .content h3 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .content .text1 {
+      /* margin: px 0 15px; */
+      margin-left: 1px;
+      font-size: 14px;
+    }
+
+    .content a {
+      text-decoration: none;
+      background: #4CAF50;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 20px;
+      font-size: 14px;
+      display: inline-block;
+    }
+    .container{
+      display: flex;
+      align-items: center;
+      /* text-align: center; */
+      justify-content: center;
+      gap: 50px;
+      margin-top: 6px;
+    }
+ 
 </style>
 </head>
 <body>
@@ -189,6 +239,54 @@
     </div>
 
 </div>
+<br><br>
+
+<div class="container">
+
+<div class="banner">
+    <img src="./shop.png" alt="Banner Image">
+
+    <div class="content">
+      <h3>MAKE A SPLASH</h3>
+      <p class="text1">Swim into capy styles</p>
+      <a href="#">SHOP NOW ▸</a>
+    </div>
+  </div>
+  <div class="banner">
+    <img src="./wedding.png" alt="Banner Image">
+
+    <div class="content">
+      <h3>Wild Weddings</h3>
+       <p class="text1">FEEL GOOD ABOUT BOOKING WITH US!</p>
+      <a href="#">LEARN MORE ▸</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+<div class="banner">
+    <img src="./hotels.png" alt="Banner Image">
+
+    <div class="content">
+      <h3>Preferred Hotels</h3>
+      <p class="text1">Places to Stay</p>
+      <a href="#">BOOK YOU ROOM ▸</a>
+    </div>
+  </div>
+  <div class="banner">
+    <img src="./adventure.png" alt="Banner Image">
+
+    <div class="content">
+      <h3>MAKE A SPLASH</h3>
+       <p class="text1">Swim into capy styles</p>
+      <a href="#">LEARN MORE ▸</a>
+    </div>
+  </div>
+</div>
+
+
+ 
 
 </body>
 </html>
